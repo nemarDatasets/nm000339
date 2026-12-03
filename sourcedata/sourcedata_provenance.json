@@ -5,7 +5,7 @@
  "retrieved": "2026-08-11",
  "retrieved_by": "moabb.datasets.Stieger2021.data_path()",
  "upstream_cache_root": "/expanse/lustre/scratch/bpinto/temp_project/sourcedata_staging/mne_data/MNE-Stieger2021-data",
- "license": "CC-BY-NC-4.0",
+ "license": "CC-BY-4.0",
  "doi": "10.1038/s41597-021-00883-1",
  "naming": "upstream_filenames_restored",
  "n_files": 598,

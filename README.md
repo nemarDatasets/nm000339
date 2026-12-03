@@ -134,7 +134,7 @@ Documentation
 -------------
   Description: Continuous sensorimotor rhythm based brain computer interface learning in a large population
   DOI: 10.1038/s41597-021-00883-1
-  License: CC-BY-NC-4.0
+  License: CC-BY-4.0
   Investigators: James R. Stieger, Stephen A. Engel, Bin He
   Senior author: Bin He
   Contact: bhe1@andrew.cmu.edu
