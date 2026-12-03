@@ -41,7 +41,7 @@
     {
       "identifier": "10.1038/s41597-021-00883-1",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.13123148.v1",
@@ -108,5 +108,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "077acce8aad2d2604d32c8292a2d70f6ae06eed2d4d1c1e4a072ff3db77f7a00"
+  "source_hash": "87fd441d0f931ef0158ae18f31c4c153cf56bfcf80b4c2d9b5d3f1b5a0198c5f"
 }
