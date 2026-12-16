@@ -1,5 +1,5 @@
 {
-  "Name": "Stieger et al. 2021 — Continuous sensorimotor rhythm based brain computer interface learning in a large population",
+  "Name": "Stieger et al. 2021 \u2014 Continuous sensorimotor rhythm based brain computer interface learning in a large population",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
@@ -35,10 +35,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.1038/s41597-021-00883-1",
-      "URL": "https://doi.org/10.6084/m9.figshare.13123148.v1"
+      "URL": "https://doi.org/10.6084/m9.figshare.13123148.v1",
+      "Version": "1"
     },
     {
-      "DOI": "doi:10.1038/s41597-021-00883-1"
+      "DOI": "10.1038/s41597-021-00883-1",
+      "Version": "1"
     }
   ],
   "Keywords": [
