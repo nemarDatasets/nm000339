@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Stieger et al. 2021 — Continuous sensorimotor rhythm based brain computer interface learning in a large population",
-  "description": "A large longitudinal EEG dataset of sensorimotor rhythm (SMR) based brain-computer interface (BCI) learning. It contains over 600 hours of recordings from 62 healthy adults across up to 11 online training sessions. Participants performed continuous cursor control in three tasks (LR, UD, 2D) using four motor-imagery classes (left hand, right hand, both hands, rest). The data support the design, evaluation and improvement of BCI algorithms.",
-  "methods_description": "Participants completed 7-11 online BCI training sessions of 450 trials each, spanning three tasks (LR, UD, 2D) in 6 runs. EEG was recorded with 62 channels using Neuroscan SynAmps RT amplifiers at 1000 Hz. Online control used Laplacian spatial filtering around C3/C4 and an autoregressive spectral estimate (order 16). The control signal was alpha power (12 Hz ± 1.5 Hz): horizontal cursor motion was driven by lateralized alpha power (C4-C3) and vertical motion by total alpha power (C4+C3). Control signals were normalized to zero mean and unit variance, and the cursor position was updated every 40 ms.",
+  "description": "A large longitudinal EEG dataset of continuous sensorimotor rhythm (SMR) based brain-computer interface (BCI) control. It contains recordings from 62 healthy adults across up to 11 online training sessions, with four motor-imagery-based tasks (left hand, right hand, both hands, rest) controlling a cursor in one and two dimensions. The dataset supports the design, evaluation, and improvement of BCI algorithms and the study of how individuals learn SMR-BCI control.",
+  "methods_description": "62-channel EEG was recorded at 1000 Hz with Neuroscan SynAmps RT amplifiers and a Quik-Cap in a 10-10 montage. Participants completed 7-11 online BCI sessions of 450 trials each across left/right (LR), up/down (UD), and 2D cursor tasks. Online control used Laplacian spatial filtering around C3/C4, an order-16 autoregressive spectral estimate, and alpha band power, with the cursor updated every 40 ms.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,10 +31,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "EEG"
+      "term": "longitudinal learning"
     },
     {
-      "term": "longitudinal learning"
+      "term": "EEG"
     }
   ],
   "related_identifiers": [
@@ -101,6 +101,7 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -108,5 +109,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "e2f5c86a4cbf3df02d71a4366df4f82a162d58ba51f7b4c67fef335c0878a6cc"
+  "source_hash": "5e7967f0f68f632c5eedb2a45e515086bfd0da4587761f4ac8e29d5061ba8994"
 }
