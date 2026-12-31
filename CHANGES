@@ -1,0 +1,3 @@
+1.0.5 2026-12-30
+  - License corrected from CC BY-NC 4.0 to CC BY 4.0, in dataset_description.json, README.md, code/Stieger2021.metadata.yaml, sourcedata/README.md, sourcedata/sourcedata_provenance.json and NEMAR's metadata. The source record (10.6084/m9.figshare.13123148.v1) and the article (10.1038/s41597-021-00883-1) both state CC BY 4.0.
+  - ReferencesAndLinks: link to the article added. No recording, channel or event file changed.
