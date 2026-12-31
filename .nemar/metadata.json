@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Stieger et al. 2021 — Continuous sensorimotor rhythm based brain computer interface learning in a large population",
-  "description": "A large longitudinal EEG dataset of continuous sensorimotor rhythm (SMR) based brain-computer interface (BCI) control. It contains recordings from 62 healthy adults across up to 11 online training sessions, with four motor-imagery-based tasks (left hand, right hand, both hands, rest) controlling a cursor in one and two dimensions. The dataset supports the design, evaluation, and improvement of BCI algorithms and the study of how individuals learn SMR-BCI control.",
-  "methods_description": "62-channel EEG was recorded at 1000 Hz with Neuroscan SynAmps RT amplifiers and a Quik-Cap in a 10-10 montage. Participants completed 7-11 online BCI sessions of 450 trials each across left/right (LR), up/down (UD), and 2D cursor tasks. Online control used Laplacian spatial filtering around C3/C4, an order-16 autoregressive spectral estimate, and alpha band power, with the cursor updated every 40 ms.",
+  "description": "A large longitudinal EEG dataset of sensorimotor rhythm (SMR) based brain-computer interface learning. It comprises over 600 hours of 62-channel recordings from 62 healthy adults across up to 11 online training sessions. Participants performed continuous cursor control using motor imagery of left hand, right hand, both hands, and rest across left-right, up-down, and 2D tasks.",
+  "methods_description": "EEG was recorded at 1000 Hz from 62 channels using Neuroscan SynAmps RT amplifiers and a Quik-Cap in a 10-10 montage. Each session comprised 450 trials in 3 tasks (LR, UD, 2D), organized into 18 blocks. Online control used Laplacian spatial filtering around C3/C4 and an autoregressive spectral estimate (order 16), with alpha power (12 Hz ± 1.5 Hz) driving cursor movement updated every 40 ms. Horizontal cursor motion was controlled by lateralized alpha power (C4-C3), and vertical motion by total alpha power (C4+C3). Control signals were normalized to zero mean and unit variance.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,14 +15,10 @@
   },
   "keywords": [
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "brain-computer interface"
     },
     {
       "term": "sensorimotor rhythm"
@@ -32,9 +28,6 @@
     },
     {
       "term": "longitudinal learning"
-    },
-    {
-      "term": "EEG"
     }
   ],
   "related_identifiers": [
@@ -109,5 +102,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "5e7967f0f68f632c5eedb2a45e515086bfd0da4587761f4ac8e29d5061ba8994"
+  "source_hash": "e00993e0359f77740f54ecfcfa9cade28a7ce8cf70733418db314b2d25841b85"
 }
